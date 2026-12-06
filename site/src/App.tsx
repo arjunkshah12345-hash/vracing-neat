@@ -143,15 +143,15 @@ export default function App() {
               <span className="text-primary">{race.rivalName}</span> live on the
               deployed game: four laps of {race.track}, first place by 4.23 seconds.
             </p>
-            <div className="grid gap-[2ch] sm:grid-cols-2">
+            <div className="grid grid-cols-1 gap-[2ch] sm:grid-cols-2 [&>*]:min-w-0">
               <div className="flex flex-col">
                 <span className="text-muted-foreground">NEAT · 1st</span>
-                <DitherNumber value={race.totalNeat} size="xl" format={{ minimumFractionDigits: 2 }} suffix="s" />
+                <DitherNumber className="max-sm:text-6xl" value={race.totalNeat} size="xl" format={{ minimumFractionDigits: 2 }} suffix="s" />
                 <span className="text-primary">{clock(race.totalNeat)} on the race clock</span>
               </div>
               <div className="flex flex-col opacity-60">
                 <span className="text-muted-foreground">{race.rivalName} · 2nd</span>
-                <DitherNumber value={race.totalRival} size="xl" format={{ minimumFractionDigits: 2 }} suffix="s" accent="none" />
+                <DitherNumber className="max-sm:text-6xl" value={race.totalRival} size="xl" format={{ minimumFractionDigits: 2 }} suffix="s" accent="none" />
                 <span>{clock(race.totalRival)}</span>
               </div>
             </div>
@@ -179,7 +179,8 @@ export default function App() {
           }
         >
           <Video src="gameplay.mp4" label="gameplay · amber woods · 4 laps" poster="frames/f34.jpg" />
-          <div className="mt-10 grid items-start gap-10 lg:grid-cols-[auto_minmax(0,1fr)]">
+          <div className="mt-10 grid grid-cols-1 items-start gap-10 lg:grid-cols-[auto_minmax(0,1fr)] [&>*]:min-w-0">
+            <div className="overflow-x-auto">
             <Table widths={[9, 11, 15, 9]}>
               <TableHeader>
                 <TableRow>
@@ -208,6 +209,7 @@ export default function App() {
                 </TableRow>
               </TableBody>
             </Table>
+            </div>
             <BarChart
               data={laps}
               x={(d) => d.lap}
@@ -238,7 +240,7 @@ export default function App() {
           }
         >
           <Video src="race-and-network.mp4" label="race + live activations" poster="frames/poster-brain.jpg" />
-          <div className="mt-10 grid gap-6 lg:grid-cols-[minmax(0,1fr)_32ch]">
+          <div className="mt-10 grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,1fr)_32ch] [&>*]:min-w-0">
             <AsciiBox width={80} fluid title="the champion · gen 420" tone="primary" className="w-full min-w-0">
               <div className="p-[1ch]">
                 <NetworkGraph />
@@ -264,13 +266,13 @@ export default function App() {
           title="420 generations"
           kicker="Three training stages, each starting from the last stage's champion. Each stage scores fitness differently, so compare within a stage, not across."
         >
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4 [&>*]:min-w-0">
             <StatCard label="generations" value={metrics.length} trend={metrics.filter((_, i) => i % 20 === 0).map((m) => m.g)} />
             <StatCard label="neurons" value={last.nodes} trend={metrics.filter((_, i) => i % 20 === 0).map((m) => m.nodes)} />
             <StatCard label="connections" value={last.edges} trend={metrics.filter((_, i) => i % 20 === 0).map((m) => m.edges)} />
             <StatCard label="species" value={last.species} trend={metrics.filter((_, i) => i % 20 === 0).map((m) => m.species)} />
           </div>
-          <div className="mt-10 grid gap-8 lg:grid-cols-3">
+          <div className="mt-10 grid grid-cols-1 gap-8 lg:grid-cols-3 [&>*]:min-w-0">
             {stages.map((s) => {
               const rows = metrics.filter((m) => m.stage === s.key);
               return (
@@ -320,7 +322,7 @@ export default function App() {
           title="How it got there"
           kicker="Everything ran on Vercel Sandbox VMs: training, the rival, the browser, the renders."
         >
-          <ol className="grid gap-6 md:grid-cols-2">
+          <ol className="grid grid-cols-1 gap-6 md:grid-cols-2 [&>*]:min-w-0">
             {[
               ["The simulator is the game", "The race engine is the site's own client code, loaded in Node. The policy sees the same 48 observations the browser builds, with the same one-tick control delay, at 60 Hz."],
               ["NEAT, in three stages", "Stage 1 learns to finish four laps. Stage 2 prices every tick so faster laps dominate fitness. Stage 3 is a pure time trial, about 14 generations a minute."],
