@@ -1,0 +1,17 @@
+import {chromium} from 'playwright';
+const b=await chromium.launch({channel:'chromium',args:['--no-sandbox','--enable-unsafe-swiftshader','--enable-unsafe-webgpu','--use-angle=swiftshader','--disable-dev-shm-usage']});
+const page=await b.newPage({viewport:{width:960,height:600}});
+page.on('pageerror',e=>console.log('PageError',e.message.slice(0,250)));
+page.on('requestfailed',r=>console.log('failed',r.url().slice(0,100)));
+await page.goto('https://vracing.vercel.app',{waitUntil:'domcontentloaded'});
+await page.waitForTimeout(3500);
+console.log('landing', (await page.locator('body').innerText()).slice(0,650));
+console.log('targets',await page.locator('a,button').evaluateAll(els=>els.filter(e=>e.getClientRects().length).map(e=>[e.innerText,e.getAttribute('aria-label'),e.getAttribute('href')]).slice(0,22)));
+if (await page.getByRole('button',{name:'Skip',exact:true}).isVisible()) await page.getByRole('button',{name:'Skip',exact:true}).click({force:true});
+await page.getByRole('button',{name:'Race',exact:true}).click({timeout:10000,force:true});
+await page.waitForTimeout(6000);
+console.log('after race',page.url(),(await page.locator('body').innerText()).slice(0,1200));
+console.log('canvas',await page.locator('canvas').evaluateAll(els=>els.map(e=>Object.assign({},e.dataset))));
+await page.getByText('Amber Woods',{exact:true}).last().click({timeout:12000,force:true});
+await page.waitForTimeout(2500);console.log('select screen', (await page.locator('body').innerText()).slice(0,1400));console.log(await page.getByRole('button').allInnerTexts());
+await b.close();

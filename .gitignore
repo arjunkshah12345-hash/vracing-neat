@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env*
+.vercel/
+runs/*/generations/
+game/vendor/*
+!game/vendor/README.md
+site/public/media/
+.DS_Store

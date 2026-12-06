@@ -1,0 +1,12 @@
+{"t":0.001,"type":"start","origin":"https://vracing.vercel.app","track":"red-mesa","gpu":"swiftshader","checkpointSha":"591b4c75d5edddb80029f1826f16e5c238f33d088f68ddbbfc74f3a40636c5e8","generation":156,"fitness":18954.164013235044}
+{"t":30.453,"type":"menu-race"}
+{"t":30.64,"type":"track"}
+{"t":31.129,"type":"confirm"}
+{"t":45.385,"type":"pilot","mode":"worker","chunk":"https://vracing.vercel.app/_next/static/immutable/chunks/2u477j9160et4.js","ready":{"type":"__vrc","ready":true,"slow":15,"nodes":62}}
+{"t":45.386,"type":"session","runId":"445f8708-6b35-4c12-b6f4-29b989136cf0","track":"red-mesa","laps":4,"cars":["p1","p2"],"rival":"df7b21bc19769a59bae4d55bebce18306b77a7ef48387ca35377e44bbc0c092a","simulation":"worker"}
+{"t":73.376,"type":"race-start","phase":"countdown"}
+{"t":605.917,"type":"lap","lap":1,"lapTimes":[1939]}
+{"t":1046.199,"type":"lap","lap":2,"lapTimes":[1939,1771]}
+{"t":1489.376,"type":"lap","lap":3,"lapTimes":[1939,1771,1773]}
+{"t":1931.751,"type":"lap","lap":4,"lapTimes":[1939,1771,1773,1768]}
+{"t":1931.752,"type":"player-finished","finished":["p2","p1"],"tick":7431,"lapTimes":[1939,1771,1773,1768]}

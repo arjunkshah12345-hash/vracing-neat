@@ -1,0 +1,1860 @@
+{
+  "ok": true,
+  "origin": "https://vracing.vercel.app",
+  "track": "red-mesa",
+  "laps": 4,
+  "runId": "445f8708-6b35-4c12-b6f4-29b989136cf0",
+  "finishOrder": [
+    "p2",
+    "p1"
+  ],
+  "playerFinished": true,
+  "playerWon": false,
+  "playerLapTimesTicks": [
+    1939,
+    1771,
+    1773,
+    1768
+  ],
+  "rival": "df7b21bc19769a59bae4d55bebce18306b77a7ef48387ca35377e44bbc0c092a",
+  "decisions": 7201,
+  "finalTick": 7431,
+  "resultText": "",
+  "trace": [
+    {
+      "type": "__vrc",
+      "tick": 180,
+      "green": 1,
+      "calls": 181,
+      "outputs": [
+        0.851,
+        -0.825,
+        -0.164,
+        -0.996
+      ],
+      "speed": 0,
+      "lap": 0,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 240,
+      "green": 61,
+      "calls": 241,
+      "outputs": [
+        0.965,
+        -0.979,
+        0.007,
+        -0.996
+      ],
+      "speed": 19.9057050320587,
+      "lap": 0,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 300,
+      "green": 121,
+      "calls": 301,
+      "outputs": [
+        0.983,
+        -0.996,
+        0.002,
+        -0.996
+      ],
+      "speed": 36.46014389894485,
+      "lap": 0,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 360,
+      "green": 181,
+      "calls": 361,
+      "outputs": [
+        0.985,
+        -0.999,
+        0,
+        -0.996
+      ],
+      "speed": 54.30119544208681,
+      "lap": 0,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 420,
+      "green": 241,
+      "calls": 421,
+      "outputs": [
+        0.982,
+        -1,
+        0,
+        -0.995
+      ],
+      "speed": 67.68372518802975,
+      "lap": 0,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 480,
+      "green": 301,
+      "calls": 481,
+      "outputs": [
+        0.982,
+        -1,
+        0,
+        -0.995
+      ],
+      "speed": 77.5678930655039,
+      "lap": 0,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 540,
+      "green": 361,
+      "calls": 541,
+      "outputs": [
+        0.979,
+        -1,
+        0.18,
+        -1
+      ],
+      "speed": 84.46976885777421,
+      "lap": 0,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 600,
+      "green": 421,
+      "calls": 601,
+      "outputs": [
+        0.97,
+        -1,
+        0.724,
+        -1
+      ],
+      "speed": 88.27730442848055,
+      "lap": 0,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 660,
+      "green": 481,
+      "calls": 661,
+      "outputs": [
+        0.975,
+        -1,
+        0.901,
+        -0.999
+      ],
+      "speed": 88.48813174489949,
+      "lap": 0,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 720,
+      "green": 541,
+      "calls": 721,
+      "outputs": [
+        0.968,
+        -1,
+        0.007,
+        -0.995
+      ],
+      "speed": 91.44749566057708,
+      "lap": 0,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 780,
+      "green": 601,
+      "calls": 781,
+      "outputs": [
+        0.972,
+        -1,
+        -0.299,
+        -0.843
+      ],
+      "speed": 93.8423393309753,
+      "lap": 0,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 840,
+      "green": 661,
+      "calls": 841,
+      "outputs": [
+        0.973,
+        -1,
+        -0.998,
+        -0.948
+      ],
+      "speed": 93.38535441868424,
+      "lap": 0,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 900,
+      "green": 721,
+      "calls": 901,
+      "outputs": [
+        0.97,
+        -1,
+        -0.983,
+        -0.996
+      ],
+      "speed": 92.69684953390014,
+      "lap": 0,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 960,
+      "green": 781,
+      "calls": 961,
+      "outputs": [
+        0.985,
+        -1,
+        0.989,
+        -0.831
+      ],
+      "speed": 60.32833081076445,
+      "lap": 0,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 1020,
+      "green": 841,
+      "calls": 1021,
+      "outputs": [
+        0.982,
+        -1,
+        0.566,
+        -0.998
+      ],
+      "speed": 69.54087112381657,
+      "lap": 0,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 1080,
+      "green": 901,
+      "calls": 1081,
+      "outputs": [
+        0.978,
+        -1,
+        0,
+        -0.995
+      ],
+      "speed": 78.79780282998982,
+      "lap": 0,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 1140,
+      "green": 961,
+      "calls": 1141,
+      "outputs": [
+        0.975,
+        -1,
+        0.001,
+        -0.995
+      ],
+      "speed": 85.40124902715407,
+      "lap": 0,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 1200,
+      "green": 1021,
+      "calls": 1201,
+      "outputs": [
+        0.975,
+        -1,
+        -0.058,
+        -0.995
+      ],
+      "speed": 89.95821971153411,
+      "lap": 0,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 1260,
+      "green": 1081,
+      "calls": 1261,
+      "outputs": [
+        0.983,
+        -1,
+        0.424,
+        -0.992
+      ],
+      "speed": 92.76039099097572,
+      "lap": 0,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 1320,
+      "green": 1141,
+      "calls": 1321,
+      "outputs": [
+        0.973,
+        -1,
+        -0.025,
+        -0.994
+      ],
+      "speed": 94.36833889199772,
+      "lap": 0,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 1380,
+      "green": 1201,
+      "calls": 1381,
+      "outputs": [
+        0.969,
+        -1,
+        0.791,
+        -1
+      ],
+      "speed": 73.92285035708774,
+      "lap": 0,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 1440,
+      "green": 1261,
+      "calls": 1441,
+      "outputs": [
+        0.983,
+        -1,
+        0.926,
+        -1
+      ],
+      "speed": 78.75329815756623,
+      "lap": 0,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 1500,
+      "green": 1321,
+      "calls": 1501,
+      "outputs": [
+        0.975,
+        -1,
+        -0.001,
+        -0.995
+      ],
+      "speed": 84.91174726734019,
+      "lap": 0,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 1560,
+      "green": 1381,
+      "calls": 1561,
+      "outputs": [
+        0.979,
+        -1,
+        0.074,
+        -0.895
+      ],
+      "speed": 89.20841122167953,
+      "lap": 0,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 1620,
+      "green": 1441,
+      "calls": 1621,
+      "outputs": [
+        0.985,
+        -1,
+        -1,
+        0.495
+      ],
+      "speed": 93.32749548598665,
+      "lap": 0,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 1680,
+      "green": 1501,
+      "calls": 1681,
+      "outputs": [
+        0.985,
+        -0.997,
+        0.209,
+        -1
+      ],
+      "speed": 38.061273032686266,
+      "lap": 0,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 1740,
+      "green": 1561,
+      "calls": 1741,
+      "outputs": [
+        0.985,
+        -1,
+        0.006,
+        -0.995
+      ],
+      "speed": 55.04318031687147,
+      "lap": 0,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 1800,
+      "green": 1621,
+      "calls": 1801,
+      "outputs": [
+        0.981,
+        -1,
+        0.001,
+        -0.995
+      ],
+      "speed": 68.21685045439473,
+      "lap": 0,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 1860,
+      "green": 1681,
+      "calls": 1861,
+      "outputs": [
+        0.978,
+        -1,
+        -0.032,
+        -0.995
+      ],
+      "speed": 77.89193775704,
+      "lap": 0,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 1920,
+      "green": 1741,
+      "calls": 1921,
+      "outputs": [
+        0.98,
+        -1,
+        0.045,
+        -1
+      ],
+      "speed": 66.83771439135349,
+      "lap": 0,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 1980,
+      "green": 1801,
+      "calls": 1981,
+      "outputs": [
+        0.979,
+        -1,
+        0.926,
+        -1
+      ],
+      "speed": 74.93922301003431,
+      "lap": 0,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 2040,
+      "green": 1861,
+      "calls": 2041,
+      "outputs": [
+        0.989,
+        -1,
+        0.406,
+        -0.994
+      ],
+      "speed": 77.534956286926,
+      "lap": 0,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 2100,
+      "green": 1921,
+      "calls": 2101,
+      "outputs": [
+        0.975,
+        -1,
+        -0.004,
+        -0.995
+      ],
+      "speed": 84.1200832125978,
+      "lap": 0,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 2160,
+      "green": 1981,
+      "calls": 2161,
+      "outputs": [
+        0.973,
+        -1,
+        0,
+        -0.996
+      ],
+      "speed": 89.08031919402632,
+      "lap": 1,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 2220,
+      "green": 2041,
+      "calls": 2221,
+      "outputs": [
+        0.971,
+        -1,
+        0,
+        -0.995
+      ],
+      "speed": 92.45172684172286,
+      "lap": 1,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 2280,
+      "green": 2101,
+      "calls": 2281,
+      "outputs": [
+        0.97,
+        -1,
+        -0.027,
+        -0.995
+      ],
+      "speed": 94.73935087748953,
+      "lap": 1,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 2340,
+      "green": 2161,
+      "calls": 2341,
+      "outputs": [
+        0.966,
+        -1,
+        0.747,
+        -0.998
+      ],
+      "speed": 95.82375957577568,
+      "lap": 1,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 2400,
+      "green": 2221,
+      "calls": 2401,
+      "outputs": [
+        0.985,
+        -1,
+        0.74,
+        -0.941
+      ],
+      "speed": 78.68512479410246,
+      "lap": 1,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 2460,
+      "green": 2281,
+      "calls": 2461,
+      "outputs": [
+        0.973,
+        -1,
+        -0.02,
+        -0.994
+      ],
+      "speed": 84.41853296582212,
+      "lap": 1,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 2520,
+      "green": 2341,
+      "calls": 2521,
+      "outputs": [
+        0.972,
+        -1,
+        0.023,
+        -0.995
+      ],
+      "speed": 89.25244261113595,
+      "lap": 1,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 2580,
+      "green": 2401,
+      "calls": 2581,
+      "outputs": [
+        0.941,
+        -1,
+        -0.491,
+        -0.995
+      ],
+      "speed": 92.1453997023866,
+      "lap": 1,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 2640,
+      "green": 2461,
+      "calls": 2641,
+      "outputs": [
+        0.976,
+        -1,
+        0.557,
+        -0.998
+      ],
+      "speed": 90.50726292430363,
+      "lap": 1,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 2700,
+      "green": 2521,
+      "calls": 2701,
+      "outputs": [
+        0.958,
+        -1,
+        0.426,
+        -1
+      ],
+      "speed": 74.22716221672185,
+      "lap": 1,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 2760,
+      "green": 2581,
+      "calls": 2761,
+      "outputs": [
+        0.993,
+        -1,
+        0.992,
+        -0.998
+      ],
+      "speed": 65.1709009632352,
+      "lap": 1,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 2820,
+      "green": 2641,
+      "calls": 2821,
+      "outputs": [
+        0.98,
+        -1,
+        -0.002,
+        -0.995
+      ],
+      "speed": 74.16437795846673,
+      "lap": 1,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 2880,
+      "green": 2701,
+      "calls": 2881,
+      "outputs": [
+        0.977,
+        -1,
+        0.002,
+        -0.995
+      ],
+      "speed": 82.15429476663232,
+      "lap": 1,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 2940,
+      "green": 2761,
+      "calls": 2941,
+      "outputs": [
+        0.975,
+        -1,
+        0,
+        -0.995
+      ],
+      "speed": 87.72560267857509,
+      "lap": 1,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 3000,
+      "green": 2821,
+      "calls": 3001,
+      "outputs": [
+        0.965,
+        -1,
+        0.086,
+        -0.999
+      ],
+      "speed": 91.41597159204326,
+      "lap": 1,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 3060,
+      "green": 2881,
+      "calls": 3061,
+      "outputs": [
+        0.982,
+        -1,
+        0.544,
+        -0.998
+      ],
+      "speed": 93.2827874693245,
+      "lap": 1,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 3120,
+      "green": 2941,
+      "calls": 3121,
+      "outputs": [
+        0.961,
+        -1,
+        -0.191,
+        -0.999
+      ],
+      "speed": 94.8824126726613,
+      "lap": 1,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 3180,
+      "green": 3001,
+      "calls": 3181,
+      "outputs": [
+        0.99,
+        -1,
+        0.768,
+        -0.931
+      ],
+      "speed": 76.04685890028364,
+      "lap": 1,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 3240,
+      "green": 3061,
+      "calls": 3241,
+      "outputs": [
+        0.975,
+        -1,
+        -0.088,
+        -0.993
+      ],
+      "speed": 81.59994518685652,
+      "lap": 1,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 3300,
+      "green": 3121,
+      "calls": 3301,
+      "outputs": [
+        0.976,
+        -1,
+        0,
+        -0.995
+      ],
+      "speed": 87.33846675227375,
+      "lap": 1,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 3360,
+      "green": 3181,
+      "calls": 3361,
+      "outputs": [
+        0.984,
+        -1,
+        -0.067,
+        0.369
+      ],
+      "speed": 90.71657209905526,
+      "lap": 1,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 3420,
+      "green": 3241,
+      "calls": 3421,
+      "outputs": [
+        0.989,
+        -0.992,
+        -1,
+        -0.956
+      ],
+      "speed": 28.869146929442188,
+      "lap": 1,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 3480,
+      "green": 3301,
+      "calls": 3481,
+      "outputs": [
+        0.985,
+        -0.999,
+        0.019,
+        -0.996
+      ],
+      "speed": 46.39259957528787,
+      "lap": 1,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 3540,
+      "green": 3361,
+      "calls": 3541,
+      "outputs": [
+        0.983,
+        -1,
+        0.002,
+        -0.995
+      ],
+      "speed": 61.61873349285796,
+      "lap": 1,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 3600,
+      "green": 3421,
+      "calls": 3601,
+      "outputs": [
+        0.978,
+        -1,
+        -0.001,
+        -0.995
+      ],
+      "speed": 73.09867053081626,
+      "lap": 1,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 3660,
+      "green": 3481,
+      "calls": 3661,
+      "outputs": [
+        0.966,
+        -1,
+        0.509,
+        -1
+      ],
+      "speed": 81.02636372386102,
+      "lap": 1,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 3720,
+      "green": 3541,
+      "calls": 3721,
+      "outputs": [
+        0.993,
+        -1,
+        0.573,
+        -0.892
+      ],
+      "speed": 70.63063281681453,
+      "lap": 1,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 3780,
+      "green": 3601,
+      "calls": 3781,
+      "outputs": [
+        0.972,
+        -1,
+        0.094,
+        -0.971
+      ],
+      "speed": 73.68461524125416,
+      "lap": 1,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 3840,
+      "green": 3661,
+      "calls": 3841,
+      "outputs": [
+        0.978,
+        -1,
+        0.243,
+        -0.996
+      ],
+      "speed": 80.8794000247328,
+      "lap": 1,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 3900,
+      "green": 3721,
+      "calls": 3901,
+      "outputs": [
+        0.974,
+        -1,
+        0,
+        -0.996
+      ],
+      "speed": 86.82847540854706,
+      "lap": 2,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 3960,
+      "green": 3781,
+      "calls": 3961,
+      "outputs": [
+        0.971,
+        -1,
+        0,
+        -0.996
+      ],
+      "speed": 90.93119907720742,
+      "lap": 2,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 4020,
+      "green": 3841,
+      "calls": 4021,
+      "outputs": [
+        0.973,
+        -1,
+        0,
+        -0.995
+      ],
+      "speed": 93.7030338486891,
+      "lap": 2,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 4080,
+      "green": 3901,
+      "calls": 4081,
+      "outputs": [
+        0.97,
+        -1,
+        0.219,
+        -1
+      ],
+      "speed": 95.42716153540857,
+      "lap": 2,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 4140,
+      "green": 3961,
+      "calls": 4141,
+      "outputs": [
+        0.956,
+        -1,
+        0.991,
+        -1
+      ],
+      "speed": 90.47794266606117,
+      "lap": 2,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 4200,
+      "green": 4021,
+      "calls": 4201,
+      "outputs": [
+        0.983,
+        -1,
+        0.704,
+        -0.999
+      ],
+      "speed": 79.92701792926984,
+      "lap": 2,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 4260,
+      "green": 4081,
+      "calls": 4261,
+      "outputs": [
+        0.973,
+        -1,
+        0.003,
+        -0.995
+      ],
+      "speed": 85.86795833073252,
+      "lap": 2,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 4320,
+      "green": 4141,
+      "calls": 4321,
+      "outputs": [
+        0.977,
+        -1,
+        -0.281,
+        -0.885
+      ],
+      "speed": 90.0981834987022,
+      "lap": 2,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 4380,
+      "green": 4201,
+      "calls": 4381,
+      "outputs": [
+        0.967,
+        -1,
+        -0.997,
+        -0.866
+      ],
+      "speed": 91.48819832042692,
+      "lap": 2,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 4440,
+      "green": 4261,
+      "calls": 4441,
+      "outputs": [
+        0.974,
+        -1,
+        -0.135,
+        -0.994
+      ],
+      "speed": 91.67027820023598,
+      "lap": 2,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 4500,
+      "green": 4321,
+      "calls": 4501,
+      "outputs": [
+        0.982,
+        -1,
+        0.927,
+        -1
+      ],
+      "speed": 59.02326935183813,
+      "lap": 2,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 4560,
+      "green": 4381,
+      "calls": 4561,
+      "outputs": [
+        0.984,
+        -1,
+        0.869,
+        -0.999
+      ],
+      "speed": 68.44210396763364,
+      "lap": 2,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 4620,
+      "green": 4441,
+      "calls": 4621,
+      "outputs": [
+        0.979,
+        -1,
+        0,
+        -0.995
+      ],
+      "speed": 77.80824615442074,
+      "lap": 2,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 4680,
+      "green": 4501,
+      "calls": 4681,
+      "outputs": [
+        0.975,
+        -1,
+        -0.002,
+        -0.995
+      ],
+      "speed": 84.71190723082148,
+      "lap": 2,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 4740,
+      "green": 4561,
+      "calls": 4741,
+      "outputs": [
+        0.975,
+        -1,
+        -0.011,
+        -0.995
+      ],
+      "speed": 89.48636527452332,
+      "lap": 2,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 4800,
+      "green": 4621,
+      "calls": 4801,
+      "outputs": [
+        0.979,
+        -1,
+        0.44,
+        -0.993
+      ],
+      "speed": 92.49267524036168,
+      "lap": 2,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 4860,
+      "green": 4681,
+      "calls": 4861,
+      "outputs": [
+        0.974,
+        -1,
+        -0.025,
+        -0.994
+      ],
+      "speed": 94.11937787372253,
+      "lap": 2,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 4920,
+      "green": 4741,
+      "calls": 4921,
+      "outputs": [
+        0.959,
+        -1,
+        0.735,
+        -1
+      ],
+      "speed": 80.96788733206232,
+      "lap": 2,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 4980,
+      "green": 4801,
+      "calls": 4981,
+      "outputs": [
+        0.987,
+        -1,
+        0.889,
+        -1
+      ],
+      "speed": 78.37322264921708,
+      "lap": 2,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 5040,
+      "green": 4861,
+      "calls": 5041,
+      "outputs": [
+        0.975,
+        -1,
+        -0.004,
+        -0.995
+      ],
+      "speed": 84.39828747521305,
+      "lap": 2,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 5100,
+      "green": 4921,
+      "calls": 5101,
+      "outputs": [
+        0.977,
+        -1,
+        0.959,
+        -0.985
+      ],
+      "speed": 89.1278433990999,
+      "lap": 2,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 5160,
+      "green": 4981,
+      "calls": 5161,
+      "outputs": [
+        0.982,
+        -1,
+        -1,
+        -0.75
+      ],
+      "speed": 92.55455767745774,
+      "lap": 2,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 5220,
+      "green": 5041,
+      "calls": 5221,
+      "outputs": [
+        0.987,
+        -0.997,
+        -0.78,
+        -1
+      ],
+      "speed": 37.19762472727284,
+      "lap": 2,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 5280,
+      "green": 5101,
+      "calls": 5281,
+      "outputs": [
+        0.985,
+        -0.999,
+        0.01,
+        -0.995
+      ],
+      "speed": 54.2515249780145,
+      "lap": 2,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 5340,
+      "green": 5161,
+      "calls": 5341,
+      "outputs": [
+        0.981,
+        -1,
+        0.001,
+        -0.995
+      ],
+      "speed": 67.62219336818082,
+      "lap": 2,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 5400,
+      "green": 5221,
+      "calls": 5401,
+      "outputs": [
+        0.977,
+        -1,
+        -0.003,
+        -0.994
+      ],
+      "speed": 77.46315529967096,
+      "lap": 2,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 5460,
+      "green": 5281,
+      "calls": 5461,
+      "outputs": [
+        0.976,
+        -1,
+        0.73,
+        -1
+      ],
+      "speed": 66.76773257815363,
+      "lap": 2,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 5520,
+      "green": 5341,
+      "calls": 5521,
+      "outputs": [
+        0.985,
+        -1,
+        0.872,
+        -1
+      ],
+      "speed": 74.60651155170369,
+      "lap": 2,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 5580,
+      "green": 5401,
+      "calls": 5581,
+      "outputs": [
+        0.989,
+        -1,
+        0.584,
+        -0.99
+      ],
+      "speed": 76.84321039258653,
+      "lap": 2,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 5640,
+      "green": 5461,
+      "calls": 5641,
+      "outputs": [
+        0.975,
+        -1,
+        -0.006,
+        -0.995
+      ],
+      "speed": 83.5609309337237,
+      "lap": 2,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 5700,
+      "green": 5521,
+      "calls": 5701,
+      "outputs": [
+        0.973,
+        -1,
+        0,
+        -0.996
+      ],
+      "speed": 88.69551411599332,
+      "lap": 3,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 5760,
+      "green": 5581,
+      "calls": 5761,
+      "outputs": [
+        0.971,
+        -1,
+        0,
+        -0.995
+      ],
+      "speed": 92.1923681835262,
+      "lap": 3,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 5820,
+      "green": 5641,
+      "calls": 5821,
+      "outputs": [
+        0.972,
+        -1,
+        -0.012,
+        -0.995
+      ],
+      "speed": 94.56472418107056,
+      "lap": 3,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 5880,
+      "green": 5701,
+      "calls": 5881,
+      "outputs": [
+        0.968,
+        -1,
+        0.342,
+        -0.998
+      ],
+      "speed": 95.75315599222682,
+      "lap": 3,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 5940,
+      "green": 5761,
+      "calls": 5941,
+      "outputs": [
+        0.983,
+        -1,
+        0.929,
+        -0.943
+      ],
+      "speed": 79.42989481662988,
+      "lap": 3,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 6000,
+      "green": 5821,
+      "calls": 6001,
+      "outputs": [
+        0.973,
+        -1,
+        -0.013,
+        -0.994
+      ],
+      "speed": 84.51546488719248,
+      "lap": 3,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 6060,
+      "green": 5881,
+      "calls": 6061,
+      "outputs": [
+        0.971,
+        -1,
+        0.015,
+        -0.995
+      ],
+      "speed": 89.31758243565531,
+      "lap": 3,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 6120,
+      "green": 5941,
+      "calls": 6121,
+      "outputs": [
+        0.945,
+        -1,
+        -0.168,
+        -0.995
+      ],
+      "speed": 92.21278290536924,
+      "lap": 3,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 6180,
+      "green": 6001,
+      "calls": 6181,
+      "outputs": [
+        0.976,
+        -1,
+        0.584,
+        -0.999
+      ],
+      "speed": 90.44874703605214,
+      "lap": 3,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 6240,
+      "green": 6061,
+      "calls": 6241,
+      "outputs": [
+        0.954,
+        -1,
+        0.525,
+        -1
+      ],
+      "speed": 79.75437671533398,
+      "lap": 3,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 6300,
+      "green": 6121,
+      "calls": 6301,
+      "outputs": [
+        0.993,
+        -1,
+        0.926,
+        -0.993
+      ],
+      "speed": 64.63886607090559,
+      "lap": 3,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 6360,
+      "green": 6181,
+      "calls": 6361,
+      "outputs": [
+        0.98,
+        -1,
+        0,
+        -0.995
+      ],
+      "speed": 73.72052502797547,
+      "lap": 3,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 6420,
+      "green": 6241,
+      "calls": 6421,
+      "outputs": [
+        0.977,
+        -1,
+        0.002,
+        -0.995
+      ],
+      "speed": 81.8405659141743,
+      "lap": 3,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 6480,
+      "green": 6301,
+      "calls": 6481,
+      "outputs": [
+        0.975,
+        -1,
+        -0.001,
+        -0.995
+      ],
+      "speed": 87.50860620502284,
+      "lap": 3,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 6540,
+      "green": 6361,
+      "calls": 6541,
+      "outputs": [
+        0.966,
+        -1,
+        0.241,
+        -0.999
+      ],
+      "speed": 91.28176778017858,
+      "lap": 3,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 6600,
+      "green": 6421,
+      "calls": 6601,
+      "outputs": [
+        0.983,
+        -1,
+        0.608,
+        -0.998
+      ],
+      "speed": 93.2095468441263,
+      "lap": 3,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 6660,
+      "green": 6481,
+      "calls": 6661,
+      "outputs": [
+        0.965,
+        -1,
+        -0.721,
+        -0.998
+      ],
+      "speed": 94.88531641290872,
+      "lap": 3,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 6720,
+      "green": 6541,
+      "calls": 6721,
+      "outputs": [
+        0.989,
+        -1,
+        0.864,
+        -0.902
+      ],
+      "speed": 75.73043760968186,
+      "lap": 3,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 6780,
+      "green": 6601,
+      "calls": 6781,
+      "outputs": [
+        0.976,
+        -1,
+        -0.092,
+        -0.992
+      ],
+      "speed": 81.26201808185002,
+      "lap": 3,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 6840,
+      "green": 6661,
+      "calls": 6841,
+      "outputs": [
+        0.976,
+        -1,
+        0,
+        -0.995
+      ],
+      "speed": 87.10084788961096,
+      "lap": 3,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 6900,
+      "green": 6721,
+      "calls": 6901,
+      "outputs": [
+        0.983,
+        -1,
+        -0.061,
+        0.3
+      ],
+      "speed": 90.84337926468078,
+      "lap": 3,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 6960,
+      "green": 6781,
+      "calls": 6961,
+      "outputs": [
+        0.989,
+        -0.992,
+        -1,
+        -0.902
+      ],
+      "speed": 28.516151942210517,
+      "lap": 3,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 7020,
+      "green": 6841,
+      "calls": 7021,
+      "outputs": [
+        0.984,
+        -0.999,
+        0.017,
+        -0.995
+      ],
+      "speed": 46.19265127679245,
+      "lap": 3,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 7080,
+      "green": 6901,
+      "calls": 7081,
+      "outputs": [
+        0.984,
+        -1,
+        0.001,
+        -0.995
+      ],
+      "speed": 61.463308425848886,
+      "lap": 3,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 7140,
+      "green": 6961,
+      "calls": 7141,
+      "outputs": [
+        0.978,
+        -1,
+        -0.001,
+        -0.995
+      ],
+      "speed": 72.98645966009397,
+      "lap": 3,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 7200,
+      "green": 7021,
+      "calls": 7201,
+      "outputs": [
+        0.969,
+        -1,
+        0.528,
+        -0.999
+      ],
+      "speed": 80.95832233414494,
+      "lap": 3,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 7260,
+      "green": 7081,
+      "calls": 7261,
+      "outputs": [
+        0.993,
+        -1,
+        0.644,
+        -0.828
+      ],
+      "speed": 70.05001080070727,
+      "lap": 3,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 7320,
+      "green": 7141,
+      "calls": 7321,
+      "outputs": [
+        0.968,
+        -1,
+        0.279,
+        -0.983
+      ],
+      "speed": 74.60496290543566,
+      "lap": 3,
+      "finished": []
+    },
+    {
+      "type": "__vrc",
+      "tick": 7380,
+      "green": 7201,
+      "calls": 7381,
+      "outputs": [
+        0.978,
+        -1,
+        0.309,
+        -0.997
+      ],
+      "speed": 81.48614294929733,
+      "lap": 3,
+      "finished": []
+    }
+  ],
+  "video": "gameplay.mp4",
+  "videoError": null,
+  "blockedRequests": 0,
+  "blocked": [],
+  "checkpoint": {
+    "path": "/vercel/sandbox/runs/fast33/best.json",
+    "sha256": "591b4c75d5edddb80029f1826f16e5c238f33d088f68ddbbfc74f3a40636c5e8",
+    "generation": 156,
+    "fitness": 18954.164013235044
+  },
+  "pilot": {
+    "mode": "worker",
+    "slow": 15,
+    "chunk": "https://vracing.vercel.app/_next/static/immutable/chunks/2u477j9160et4.js",
+    "patched": 1,
+    "error": null
+  },
+  "gpu": "swiftshader",
+  "durationSec": 1957.1,
+  "nonGetWrites": 0
+}
