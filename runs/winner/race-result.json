@@ -1,7 +1,7 @@
 {
   "origin": "https://vracing.vercel.app",
   "track": "red-mesa",
-  "runId": "9772f3e4-8d3d-48a6-b6d7-5fd9585c3561",
+  "runId": "3ec2365f-af9c-4a10-bea1-75bd4da1ca03",
   "laps": 4,
   "finishOrder": [
     "p1",
@@ -14,7 +14,7 @@
     1735
   ],
   "rival": "09ae448824487b47644fc9af2873a8cd9b0c53cfb24d2aec5d3485873da2d05f",
-  "resultText": "1st place!\nRACE AGAIN\nCHOOSE OPPONENT\nCHOOSE TRACK\nMAIN MENU\nLap 1\n0:31.68\nLap 2\n0:29.50\nLap 3\n0:29.50\nLap 4\n0:29.50\nTotal\n2:00.18\nYou\nLap 1\n0:30.15\nLap 2\n0:28.25\nLap 3\n0:28.63\nLap 4\n0:28.92\nTotal\n1:55.95",
+  "resultText": "Replay...\n1st place!\nRACE AGAIN\nCHOOSE OPPONENT\nCHOOSE TRACK\nMAIN MENU\nLap 1\n0:31.68\nLap 2\n0:29.50\nLap 3\n0:29.50\nLap 4\n0:29.50\nTotal\n2:00.18\nYou\nLap 1\n0:30.15\nLap 2\n0:28.25\nLap 3\n0:28.63\nLap 4\n0:28.92\nTotal\n1:55.95",
   "checkpoint": {
     "path": "/vercel/sandbox/runs/solo202/best.json",
     "sha256": "e9e05fc05fab37aac980260f12f702297eab712f88dbda714e85e25a3eb8ec08",
@@ -38,7 +38,7 @@
     "mismatch": 0,
     "track": "Red Mesa Circuit"
   },
-  "retimingFactor": 3,
-  "clipStartSeconds": 27.019999999999996,
-  "outputDurationSeconds": 127.233333
+  "retimingFactor": 25,
+  "clipStartSeconds": 3.1971600000000038,
+  "outputDurationSeconds": 125.166667
 }

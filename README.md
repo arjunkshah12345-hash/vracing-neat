@@ -13,7 +13,7 @@ Amber Woods (`red-mesa`), 4 laps. The times come from the site's own results scr
 
 ## Media
 
-- [`media/gameplay.mp4`](media/gameplay.mp4): the winning race, recorded in Firefox on a CPU-only cloud VM. The capture ran at one third speed and was retimed to race speed.
+- [`media/gameplay.mp4`](media/gameplay.mp4): the winning race, recorded in Firefox on a CPU-only cloud VM. The game's clock was slowed 25× so the software renderer could draw a steady ~16 frames per race-second, and the footage was retimed to real speed. The re-recorded race reproduced the original win tick for tick.
 - [`media/race-and-network.mp4`](media/race-and-network.mp4): the same footage beside the network's live activations. They were recomputed from per-tick telemetry and matched the controls the car actually sent on all 6,957 checked ticks.
 - [`media/network-evolution.mp4`](media/network-evolution.mp4): the champion network across all 420 generations.
 
@@ -26,7 +26,7 @@ Amber Woods (`red-mesa`), 4 laps. The times come from the site's own results scr
    - gen 271–420: pure time trial (`model/solo.mjs`).
 3. **Train against the real rival.** The first live race was lost by under 1%. The rival ships as a WebAssembly program; `game/rival.mjs` runs it in Node with the site's own loader, and its lap times matched the live race. Candidates were re-ranked against it, and the gen-115 champion of the solo stage won every simulated race.
 4. **Drive inside the race worker.** A CPU-only browser renders about 1.4 fps, far too slow for per-tick control from the page, and the policies lose with any action repeat. `capture/pilot.mjs` patches the site's race-worker chunk in our own browser session so the policy runs on every simulation tick. Physics, rival and rendering are untouched.
-5. **Record on a CPU.** Chromium on SwiftShader drew the HUD but not the 3D scene. Firefox with Mesa lavapipe drew everything.
+5. **Record on a CPU.** Chromium on SwiftShader drew the HUD but not the 3D scene. Firefox (headed, under Xvfb) with Mesa lavapipe drew everything.
 
 The recorder only allows GET requests: no leaderboard or social writes reached the site.
 
@@ -54,12 +54,13 @@ node model/train.mjs --init runs/winner/checkpoint.json --adapter model/solo.mjs
   --generations 150 --population 120 --episodes 1 --seed 202
 
 # Render the network-evolution video
-python3 model/video.py runs/mine runs/mine/evolution.mp4
+python3 model/video.py runs/mine runs/mine/evolution.mp4 --fps 30 --target-seconds 24
 
 # Race it live on the site and record (Linux cloud VM: Firefox + software Vulkan)
 cd capture && npm ci && npx playwright install firefox
-node record.mjs --checkpoint ../runs/mine/best.json --track red-mesa \
-  --browser firefox --slow 3 --out ../runs/live --strict
+XDG_RUNTIME_DIR=/tmp/xdg xvfb-run -a node record.mjs --checkpoint ../runs/mine/best.json \
+  --track red-mesa --browser firefox --headed --slow 25 --timeout 5000 --out ../runs/live --strict
+# then: python3 cloud/finish_recording.py runs/live runs/mine runs/live-final
 ```
 
 `node capture/record.mjs --help` lists every recorder flag. Each `train.mjs` run writes `run.json`, `metrics.jsonl`, `best.json` and one checkpoint per generation.

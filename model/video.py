@@ -10,12 +10,13 @@ import tempfile
 from PIL import Image, ImageDraw, ImageFont
 
 WIDTH, HEIGHT = 1600, 1000
-BG, PANEL, INK, MUTED = '#10161d', '#19222d', '#f2f6fb', '#a5b5c6'
-POS, NEG, NEW = '#4ad6bc', '#ff927a', '#ffda79'
+# Phosphor palette, shared with the project site.
+BG, PANEL, INK, MUTED = '#0b0f0c', '#0e1512', '#f4fff7', '#6b8577'
+POS, NEG, NEW = '#39ff6a', '#ffb000', '#ffffff'
 
 
 def font(size):
-    return ImageFont.truetype(os.environ.get('NEAT_FONT', 'DejaVuSans.ttf'), size)
+    return ImageFont.truetype(os.environ.get('NEAT_FONT', 'DejaVuSansMono.ttf'), size)
 
 
 TITLE, LABEL, SMALL, MICRO = (font(s) for s in (42, 23, 18, 13))
@@ -76,7 +77,7 @@ def panel(checkpoint, previous, run, places, history, index, total, is_winner):
     for e in sorted(edges, key=lambda e: e['id'] in strong):
         prominent = e['id'] in strong
         positive = e['weight'] >= 0
-        color = (POS if positive else NEG) if prominent else ('#294640' if positive else '#45373a')
+        color = (POS if positive else NEG) if prominent else ('#1e3a28' if positive else '#3d3016')
         width = min(6, 1 + round(abs(e['weight']))) if prominent else 1
         a, b = places[e['from']], places[e['to']]
         draw.line([a, b], fill=color, width=width)
@@ -139,6 +140,8 @@ def main():
     parser.add_argument('output', type=Path)
     parser.add_argument('--fps', type=int, default=24)
     parser.add_argument('--seconds-per-generation', type=float, default=1.0)
+    parser.add_argument('--target-seconds', type=float, default=0,
+                        help='fit the whole run into this many seconds, giving generations whose champion changed more time')
     args = parser.parse_args()
     if args.fps < 1 or not math.isfinite(args.seconds_per_generation) or args.seconds_per_generation <= 0:
         parser.error('fps and seconds-per-generation must be positive')
@@ -156,6 +159,16 @@ def main():
     stage_counts = {}
     frames = max(1, round(args.seconds_per_generation * args.fps))
     fade = min(frames // 3, round(args.fps * .25))
+    schedule = None
+    if args.target_seconds > 0:
+        # Unchanged champions flash by; a changed champion (new weights or wiring) gets ~5x the time.
+        def key(c):
+            return json.dumps(c['genome'], sort_keys=True)
+        weights = [5 if i == 0 or key(c) != key(checkpoints[i-1]) else 1 for i, c in enumerate(checkpoints)]
+        budget = max(len(checkpoints), round(args.target_seconds * args.fps) - args.fps * 2)
+        scale = budget / sum(weights)
+        schedule = [max(1, round(w * scale)) for w in weights]
+        fade = round(args.fps * .2)
     args.output.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(dir=args.output.parent) as tmp:
         path = Path(tmp) / 'evolution.mp4'
@@ -174,11 +187,15 @@ def main():
                     is_winner = bool(stage and c['genome'] == winner.get('genome'))
                     img = panel(c, prior, run, places, stages[stage], local, len(checkpoints), is_winner)
                     raw = img.tobytes()
-                    for f in range(frames):
-                        data = (Image.blend(previous, img, (f+1)/(fade+1)).tobytes()
-                                if previous is not None and f < fade else raw)
+                    n = schedule[i] if schedule else frames
+                    blend = min(n - 1, fade) if schedule else fade
+                    for f in range(n):
+                        data = (Image.blend(previous, img, (f+1)/(blend+1)).tobytes()
+                                if previous is not None and f < blend else raw)
                         process.stdin.write(data)
                     previous = img
+                for _ in range(args.fps * 2):  # hold the final champion
+                    process.stdin.write(previous.tobytes())
             finally:
                 process.stdin.close()
             if process.wait():

@@ -174,7 +174,7 @@ export default function App() {
             <>
               Recorded in Firefox on a CPU-only cloud VM, playing the real site. The site's own
               results screen reads <span className="text-primary">"1st place!"</span>. Capture ran
-              at one third speed and was retimed to race speed.
+              with the game clock slowed 25× for the software renderer, then retimed to race speed.
             </>
           }
         >
@@ -328,7 +328,7 @@ export default function App() {
               ["NEAT, in three stages", "Stage 1 learns to finish four laps. Stage 2 prices every tick so faster laps dominate fitness. Stage 3 is a pure time trial, about 14 generations a minute."],
               ["Train against the real rival", "The first live race was lost by under 1%. Kimi K3.1 Pro ships as a WebAssembly program; run in Node with the site's own loader, it matched the live race lap for lap, so candidates were re-ranked against it."],
               ["Drive inside the race worker", "A CPU-only browser renders about 1.4 fps, far too slow for per-tick control from the page. The policy runs inside the site's simulation worker on every tick instead, with the worker clock slowed. Physics, rival and rendering are untouched."],
-              ["Record on a CPU", "Chromium on SwiftShader drew the HUD but not the 3D scene. Firefox with Mesa lavapipe drew everything, so the final capture is Firefox at one third speed, retimed afterwards."],
+              ["Record on a CPU", "Chromium on SwiftShader drew the HUD but not the 3D scene. Firefox with Mesa lavapipe drew everything, so the final capture is Firefox with the game clock slowed 25×, retimed afterwards."],
               ["Honest caveats", "One track, one rival build, one winning live race. The site's agents retrain, so a newer rival may be faster. Network writes were blocked: the recorder only made GET requests."],
             ].map(([title, body], i) => (
               <li key={title}>
@@ -356,10 +356,10 @@ cd vracing-neat
 node model/train.mjs --init runs/winner/checkpoint.json --adapter model/solo.mjs \\
   --track red-mesa --laps 4 --maxTicks 9500 --out runs/mine \\
   --generations 150 --population 120 --episodes 1 --seed 202
-python3 model/video.py runs/mine runs/mine/evolution.mp4
+python3 model/video.py runs/mine runs/mine/evolution.mp4 --fps 30 --target-seconds 24
 cd capture && npm ci && npx playwright install firefox
-node record.mjs --checkpoint ../runs/mine/best.json --track red-mesa \\
-  --browser firefox --slow 3 --out ../runs/live --strict`}</pre>
+xvfb-run -a node record.mjs --checkpoint ../runs/mine/best.json --track red-mesa \\
+  --browser firefox --headed --slow 25 --timeout 5000 --out ../runs/live --strict`}</pre>
           </AsciiBox>
           <p className="mt-6 text-muted-foreground">
             <Kbd>node capture/record.mjs --help</Kbd> lists every recorder flag. The README has the rest.
