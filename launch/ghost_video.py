@@ -11,7 +11,11 @@ ap = argparse.ArgumentParser()
 ap.add_argument('data'); ap.add_argument('out')
 ap.add_argument('--speed', type=float, default=5); ap.add_argument('--fps', type=int, default=30)
 ap.add_argument('--gens', default='1,70,140,270,340,420')
-ap.add_argument('--frames', default='')  # debug: comma list of frame indices to dump as png
+ap.add_argument('--frames', default='')
+ap.add_argument('--head', default='420 GENERATIONS APART.')
+ap.add_argument('--punch1', default='Only the last two')
+ap.add_argument('--punch2', default="beat the game's AI.")
+ap.add_argument('--safe', action='store_true')  # debug: comma list of frame indices to dump as png
 args = ap.parse_args()
 
 W, H, SS = 1080, 1920, 2
@@ -59,7 +63,7 @@ for c in cars:
 tpf = 60 * args.speed / args.fps                      # race ticks per video frame
 finishers = [c['total'] for c in cars if c['total']]
 leader_done = sorted(finishers)
-race_end_tick = sorted(finishers)[3] + 90             # run until the 4th finisher (+1.5 s)
+race_end_tick = sorted(finishers)[min(3, len(finishers) - 1)] + 90             # run until the 4th finisher (+1.5 s)
 INTRO = int(0.6 * args.fps); RACE = int(math.ceil(race_end_tick / tpf))
 RESULTS = int(4.2 * args.fps); CARD = int(2.8 * args.fps)
 N = INTRO + RACE + RESULTS + CARD
@@ -69,7 +73,8 @@ def state(c, tick):
     return c['traj'][i], c['prog'][i], i
 
 # --- static background ----------------------------------------------------------------------
-TRK = (40, 400, 1040, 1330)                           # track viewport (x0,y0,x1,y1)
+TRK = (40, 470, 1040, 1085) if args.safe else (40, 400, 1040, 1330)
+HY = 140 if args.safe else 0                           # track viewport (x0,y0,x1,y1)
 ex = np.concatenate([tx + nx * HW, tx - nx * HW]); ey = np.concatenate([ty + ny * HW, ty - ny * HW])
 mx, Mx, my, My = ex.min(), ex.max(), ey.min(), ey.max()
 sc = min((TRK[2] - TRK[0] - 40) / (Mx - mx), (TRK[3] - TRK[1] - 40) / (My - my))
@@ -95,10 +100,10 @@ def background():
     a, b = to(tx[0] + nx[0] * HW, ty[0] + ny[0] * HW), to(tx[0] - nx[0] * HW, ty[0] - ny[0] * HW)
     d.line([a, b], fill=TEXT, width=4 * SS)
     # header
-    d.text((60 * SS, 70 * SS), 'NEAT  ·  vracing.vercel.app', font=font(28 * SS, False), fill=P)
-    d.text((56 * SS, 112 * SS), 'SAME AI.', font=font(118 * SS), fill=TEXT)
-    d.text((60 * SS, 250 * SS), '420 GENERATIONS APART.', font=font(62 * SS), fill=P)
-    d.text((60 * SS, 1872 * SS), f'{args.speed:g}× speed · each ghost raced Kimi head-to-head in the game\'s engine',
+    d.text((60 * SS, (70 + HY) * SS), 'NEAT  ·  vracing.vercel.app', font=font(28 * SS, False), fill=P)
+    d.text((56 * SS, (112 + HY) * SS), 'SAME AI.', font=font(118 * SS), fill=TEXT)
+    d.text((60 * SS, (250 + HY) * SS), args.head, font=font(62 * SS), fill=P)
+    d.text((60 * SS, (1300 if args.safe else 1872) * SS), f'{args.speed:g}× speed · each ghost raced Kimi head-to-head in the game\'s engine',
            font=font(20 * SS, False), fill=MUT)
     return im
 BGIMG = background()
@@ -113,7 +118,7 @@ def clock(tick):
     s = tick / 60; m = int(s // 60); return f'{m}:{s - 60 * m:05.2f}'
 
 # leaderboard ordering, smoothed row positions, computed sequentially
-ROW0, ROWH = 1380, 66
+ROW0, ROWH = (1100, 64) if args.safe else (1380, 66)
 def rank_at(tick):
     if tick < 420: tick = 420
     def key(c):
@@ -192,8 +197,8 @@ def frame(f):
             d.text((1000 * SS, y + 6 * SS), tt, font=font(44 * SS), fill=col + (int(255 * ra),), anchor='ra')
         ba = ease((t - 1.6) / 0.5)
         if ba > 0:
-            d.text((80 * SS, 1290 * SS), 'Only the last two', font=font(54 * SS), fill=TEXT + (int(255 * ba),))
-            d.text((80 * SS, 1356 * SS), 'beat the game\'s AI.', font=font(54 * SS), fill=P + (int(255 * ba),))
+            d.text((80 * SS, (1000 if args.safe else 1290) * SS), args.punch1, font=font(54 * SS), fill=TEXT + (int(255 * ba),))
+            d.text((80 * SS, (1066 if args.safe else 1356) * SS), args.punch2, font=font(54 * SS), fill=P + (int(255 * ba),))
     return im.resize((W, H), Image.LANCZOS)
 
 def end_card(t):

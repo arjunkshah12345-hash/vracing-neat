@@ -21,3 +21,13 @@ Rebuild with `node launch/ghosts.mjs <bot.json> <lineageDir> ghosts.json 1 70 14
 | 420 | 65 / 52 | 1:55.95 | **won**: identical lap ticks to the live race |
 
 Gen 1 is not a random network. The lineage starts from a sparse "driving prior" (9 links), so it can already drive.
+
+## Motion launch videos
+
+| File | Length | What it is |
+|---|---|---|
+| `launch-film-16x9.mp4` | 43 s | HyperFrames launch film. Beats: launch from the grid → gen 1 left behind → gen 70 crashes → evolution → gen 270 loses by half a second → trained against the real rival → the real 1:55.95 finish → "65 neurons. Zero lines of driving code." → end card. The project is in `~/Projects/vracing-neat-film`, and `film_build_scenes.py` regenerates its scenes. |
+| `gen1-vs-gen420-vertical.mp4` | 30 s | Vertical duel: gen 1 vs gen 420 vs Kimi. Gen 420 finishes 17.8 s ahead of gen 1. |
+| `crash-loop-vertical.mp4` | 7 s | Loop: gen 70 crashes at a corner, then gen 420 takes the same corner flat out. |
+
+Top-down shots come from `topdown.py`, which renders positions from head-to-head races in the game's own engine. All three videos are silent; add a trending sound in the app when posting.
